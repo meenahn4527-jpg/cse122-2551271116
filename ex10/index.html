@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ với chúng tôi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <article class="the-form">
+        <!-- Đầu thẻ Form -->
+        <header>
+            <h1>Liên hệ với chúng tôi</h1>
+            <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+        </header>
+
+        <!-- Nội dung biểu mẫu -->
+        <form action="#" method="post" class="noi-dung-form">
+            <!-- Hàng 1: Họ và tên + Email -->
+            <div class="dong-2-cot">
+                <div class="nhom-input">
+                    <label for="ho-ten">Họ và tên</label>
+                    <input type="text" id="ho-ten" name="ho-ten" placeholder="Nguyễn Văn An" required>
+                </div>
+
+                <div class="nhom-input">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" required>
+                </div>
+            </div>
+
+            <!-- Hàng 2: Số điện thoại + Chủ đề -->
+            <div class="dong-2-cot">
+                <div class="nhom-input">
+                    <label for="dien-thoai">Số điện thoại</label>
+                    <input type="tel" id="dien-thoai" name="dien-thoai" placeholder="0987 654 321">
+                </div>
+
+                <div class="nhom-input">
+                    <label for="chu-de">Chủ đề</label>
+                    <select id="chu-de" name="chu-de">
+                        <option value="khoa-hoc">Hỏi về khoá học</option>
+                        <option value="ky-thuat">Hỗ trợ kỹ thuật</option>
+                        <option value="khac">Khác</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Hàng 3: Nội dung -->
+            <div class="nhom-input">
+                <label for="noi-dung">Nội dung</label>
+                <textarea id="noi-dung" name="noi-dung" rows="4" placeholder="Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ." required></textarea>
+            </div>
+
+            <!-- Hàng 4: Checkbox đồng ý -->
+            <div class="hang-checkbox">
+                <input type="checkbox" id="dong-y" name="dong-y" checked>
+                <label for="dong-y">Tôi đồng ý nhận email phản hồi.</label>
+            </div>
+
+            <!-- Hàng 5: Hai nút bấm -->
+            <div class="hang-nut">
+                <button type="submit" class="btn-gui">Gửi liên hệ</button>
+                <button type="reset" class="btn-nhap-lai">Nhập lại</button>
+            </div>
+        </form>
+    </article>
+
+</body>
+</html>

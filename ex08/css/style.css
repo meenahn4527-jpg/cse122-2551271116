@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EEF2F6;
+    color: #222222;
+    font-size: 13.5px;
+    line-height: 1.5;
+    padding: 20px 10px;
+}
+
+/* Khung bao toàn trang */
+.container {
+    width: 960px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #D3DCE6;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Header phía trên */
+.page-header {
+    padding: 18px 22px;
+    border-bottom: 2px solid #1668C1;
+    background-color: #FFFFFF;
+}
+
+.page-header h1 {
+    color: #1668C1;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Bố cục 2 cột: Menu trái + Nội dung phải */
+.layout-body {
+    display: flex;
+    align-items: stretch;
+}
+
+/* 1. Menu dọc bên trái (<nav>) */
+.sidebar {
+    width: 210px;
+    flex-shrink: 0;
+    background-color: #F4F7FA;
+    border-right: 1px solid #DCE3EC;
+    padding: 16px 18px;
+}
+
+.menu-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6B7A8C;
+    letter-spacing: 0.6px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.menu-list {
+    list-style: none;
+}
+
+.menu-list li {
+    margin-bottom: 9px;
+}
+
+.menu-list a {
+    text-decoration: none;
+    color: #1668C1;
+    font-weight: 600;
+    font-size: 13.5px;
+    transition: color 0.2s;
+}
+
+.menu-list a:hover {
+    color: #0D4482;
+    text-decoration: underline;
+}
+
+/* 2. Vùng nội dung chính (<main>) */
+.main-content {
+    flex: 1;
+    padding: 18px 22px 28px 22px;
+}
+
+.category-section {
+    margin-bottom: 24px;
+}
+
+/* Ẩn mục Du lịch nếu chưa có bài viết (bỏ dòng display: none nếu muốn hiện thanh tiêu đề Du lịch) */
+.category-section.hidden-empty {
+    display: none;
+}
+
+/* Thanh tiêu đề chuyên mục nền xanh #1668C1 */
+.category-bar {
+    background-color: #1668C1;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 3px;
+    margin-bottom: 14px;
+}
+
+/* Từng bài viết trong chuyên mục */
+.post-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 12px 0;
+    border-bottom: 1px solid #EAEFF5;
+}
+
+.post-item:last-of-type {
+    border-bottom: none;
+}
+
+.post-text {
+    flex: 1;
+}
+
+.post-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.post-title a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.post-title a:hover {
+    text-decoration: underline;
+}
+
+.post-summary {
+    color: #333333;
+    font-size: 13px;
+    text-align: justify;
+}
+
+/* Ảnh minh họa rộng 140px bên phải */
+.post-thumb {
+    width: 140px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 3px;
+    flex-shrink: 0;
+    display: block;
+}
+
+/* Liên kết Về đầu trang ở cuối chuyên mục */
+.back-to-top {
+    text-align: right;
+    margin-top: 6px;
+}
+
+.back-to-top a {
+    font-size: 12px;
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.back-to-top a:hover {
+    text-decoration: underline;
+}

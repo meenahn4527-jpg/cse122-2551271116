@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EEF2F6;
+    color: #222222;
+    font-size: 14px;
+    line-height: 1.6;
+    padding: 35px 15px;
+}
+
+/* Khung thẻ CV */
+article.the-cv {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Cột thông tin trái */
+aside.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    padding: 36px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Avatar chữ tròn */
+.avatar {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.thong-tin-chinh {
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.thong-tin-chinh h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.thong-tin-chinh .chuc-danh {
+    font-size: 13px;
+    color: #DCE8F8;
+}
+
+/* Căn trái danh sách liên hệ */
+.danh-sach-lien-he {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+    font-size: 13px;
+}
+
+.danh-sach-lien-he li {
+    margin-bottom: 11px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Cột phải */
+.cot-phai {
+    background-color: #FFFFFF;
+    padding: 32px 36px;
+}
+
+.muc-cv {
+    margin-bottom: 24px;
+}
+
+.muc-cv:last-child {
+    margin-bottom: 0;
+}
+
+/* Tiêu đề mục cột phải */
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 16px;
+    font-weight: 700;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e3ebf5;
+    margin-bottom: 12px;
+}
+
+/* 5 thẻ chip kỹ năng bo tròn */
+.danh-sach-ky-nang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    background-color: #E8F1FC;
+    color: #1565C0;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 20px;
+}
+
+/* Liên kết */
+.lien-ket-ngoai a {
+    color: #1565C0;
+    text-decoration: underline;
+    font-size: 13.5px;
+}
+
+.lien-ket-ngoai a:hover {
+    color: #0d3f7a;
+}

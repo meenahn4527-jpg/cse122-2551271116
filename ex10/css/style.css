@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EEF2F6;
+    color: #1E293B;
+    font-size: 14px;
+    line-height: 1.5;
+    padding: 35px 15px;
+}
+
+/* Khung thẻ Form */
+article.the-form {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Đầu thẻ Form */
+header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+header h1 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+header p {
+    font-size: 13.5px;
+    color: #E6F4F1;
+}
+
+/* Phần thân biểu mẫu */
+.noi-dung-form {
+    padding: 24px 26px 28px 26px;
+}
+
+/* Hàng 2 cột */
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.nhom-input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.dong-2-cot .nhom-input {
+    margin-bottom: 0;
+}
+
+.nhom-input label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.nhom-input input,
+.nhom-input select,
+.nhom-input textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #0F172A;
+    background-color: #FFFFFF;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.nhom-input input:focus,
+.nhom-input select:focus,
+.nhom-input textarea:focus {
+    border-color: #0f766e;
+}
+
+.nhom-input textarea {
+    resize: vertical;
+}
+
+/* Hàng 4: Checkbox */
+.hang-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.hang-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+    cursor: pointer;
+}
+
+.hang-checkbox label {
+    font-size: 13.5px;
+    color: #334155;
+    cursor: pointer;
+}
+
+/* Hàng 5: Hai nút bấm */
+.hang-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.hang-nut button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.hang-nut button:hover {
+    opacity: 0.9;
+}
+
+.btn-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.btn-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
