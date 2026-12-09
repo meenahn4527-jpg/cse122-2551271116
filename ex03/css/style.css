@@ -1,0 +1,62 @@
+body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        /* Khung bai viet */
+        .bai-viet {
+            width: 820px;
+            max-width: 100%;
+            padding: 28px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+        }
+
+        /* Tieu de */
+        h1 {
+            text-align: center;
+            color: #0b3d5c;
+        }
+
+        /* Doan Sapo */
+        .sapo {
+            background: #0b3d5c;
+            color: white;
+            font-style: italic;
+            padding: 14px 18px;
+            border-radius: 6px;
+            line-height: 1.6;
+        }
+
+        /* Hai doan than bai */
+        .than-bai {
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        /* Chu cai dau tien */
+        .than-bai::first-letter {
+            float: left;
+            color: #0b3d5c;
+            font-size: 3rem;
+            font-weight: bold;
+            line-height: 0.85;
+            padding: 0.1rem 0.4rem 0 0;
+        }
+
+        /* Hinh anh */
+        .anh-vinh {
+            float: right;
+            width: 250px;
+            height: auto;
+            margin: 0 0 12px 14px;
+            border-radius: 8px;
+        }
