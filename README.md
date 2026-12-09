@@ -2,9 +2,30 @@
 
 Tổng hợp bài tập môn CSE122 của Nguyen Minh Anh.
 
-## Cấu trúc
+## Giới thiệu
 
-- ex01 đến ex11: các bài tập từ 1 đến 11
+Các bài tập thực hành xây dựng trang web bằng HTML và CSS.
+Mỗi thư mục chứa file index.html là trang chính của bài.
+
+## Cấu trúc thư mục
+
+cse122-2551271116/
+├── ex01/
+├── ex02/
+├── ex03/
+├── ex04/
+├── ex05/
+├── ex06/
+├── ex07/
+├── ex08/
+├── ex09/
+├── ex10/
+├── ex11/
+└── README.md
+
+## Cách xem bài
+
+Mở file index.html trong từng thư mục bằng trình duyệt.
 
 ## Tác giả
 
