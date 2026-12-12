@@ -132,3 +132,13 @@ aside.cot-trai {
 .lien-ket-ngoai a:hover {
     color: #0d3f7a;
 }
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}

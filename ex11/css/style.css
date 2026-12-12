@@ -66,3 +66,13 @@ figcaption {
     font-size: 13px;
     color: #e2e8f0;
 }
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}

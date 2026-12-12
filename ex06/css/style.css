@@ -57,3 +57,14 @@ td:first-child {
 
 tbody tr:nth-child(odd)  { background: #FFFFFF; }
 tbody tr:nth-child(even) { background: #FDF8EF; }
+
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}

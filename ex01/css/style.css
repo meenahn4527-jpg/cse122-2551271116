@@ -42,3 +42,14 @@ hr {
   border-top: 1px solid #0033CC;
   background: #0033CC;
 }
+
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}

@@ -175,3 +175,13 @@ body {
 .back-to-top a:hover {
     text-decoration: underline;
 }
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}

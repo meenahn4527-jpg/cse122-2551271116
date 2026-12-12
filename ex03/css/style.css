@@ -60,3 +60,13 @@ body {
             margin: 0 0 12px 14px;
             border-radius: 8px;
         }
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}

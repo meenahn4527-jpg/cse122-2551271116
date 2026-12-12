@@ -54,3 +54,13 @@ p::first-letter {
   font-size: 1rem;
   font-weight: normal;
 }
+@media (max-width: 600px) {
+    .banner {
+        padding: 16px;
+    }
+
+    img {
+        width: 100%;
+        float: none;
+    }
+}
