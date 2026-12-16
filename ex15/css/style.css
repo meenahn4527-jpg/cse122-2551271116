@@ -89,3 +89,62 @@ body {
     line-height: 1.15;
     word-break: break-all;
 }
+
+/* Bàn phím lưới 4 cột × 5 hàng */
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    min-height: 52px;
+    border: none;
+    border-radius: var(--radius-btn);
+    color: var(--color-white);
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+.nut:active {
+    transform: translateY(1px);
+}
+
+.nut-so {
+    background-color: var(--color-btn-num);
+}
+
+.nut-so:hover {
+    background-color: var(--color-btn-num-hover);
+}
+
+.nut-khong {
+    grid-column: span 2;
+}
+
+.nut-phep-tinh {
+    background-color: var(--color-btn-op);
+}
+
+.nut-phep-tinh:hover {
+    background-color: var(--color-btn-op-hover);
+}
+
+.nut-xoa {
+    background-color: var(--color-btn-clear);
+}
+
+.nut-xoa:hover {
+    background-color: var(--color-btn-clear-hover);
+}
+
+.nut-bang {
+    background-color: var(--color-btn-eq);
+}
+
+.nut-bang:hover {
+    background-color: var(--color-btn-eq-hover);
+}
