@@ -363,3 +363,60 @@ function tinhKetQua() {
     trangThai.vuaTinhXong = true;
     capNhatManHinh();
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+    const banPhimEl = document.getElementById("ban-phim");
+
+    if (banPhimEl) {
+        banPhimEl.addEventListener("click", (event) => {
+            const target = event.target;
+            if (!(target instanceof HTMLButtonElement)) {
+                return;
+            }
+
+            const action = target.dataset.action;
+            const value = target.dataset.value;
+
+            if (action === "clear") {
+                xoaSach();
+            } else if (action === "paren") {
+                themNgoacThongMinh();
+            } else if (action === "equals") {
+                tinhKetQua();
+            } else if (value) {
+                themKyTu(value);
+            }
+        });
+    }
+
+    document.addEventListener("keydown", (event) => {
+        const key = event.key;
+
+        if ((key >= "0" && key <= "9") || key === "." || key === "%" || key === "+") {
+            themKyTu(key);
+        } else if (key === "-") {
+            themKyTu("−");
+        } else if (key === "*") {
+            themKyTu("×");
+        } else if (key === "/") {
+            event.preventDefault();
+            themKyTu("÷");
+        } else if (key === "(" || key === ")") {
+            if (trangThai.vuaTinhXong) {
+                trangThai.bieuThuc = "";
+                trangThai.vuaTinhXong = false;
+            }
+            trangThai.bieuThuc += key;
+            capNhatManHinh();
+        } else if (key === "Enter" || key === "=") {
+            event.preventDefault();
+            tinhKetQua();
+        } else if (key === "Backspace") {
+            xoaKyTuCuoi();
+        } else if (key === "Escape" || key === "c" || key === "C") {
+            xoaSach();
+        }
+    });
+
+    capNhatManHinh();
+});
