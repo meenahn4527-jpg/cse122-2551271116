@@ -19,6 +19,34 @@
                 <div class="thu" id="hien-thi-thu">Thứ Năm</div>
             </div>
         </section>
+
+        <!-- Dòng lời chào theo buổi -->
+        <p class="chao" id="loi-chao">Chào buổi sáng!</p>
+
+        <!-- Biểu mẫu tra cứu ngày/tháng/năm -->
+        <section aria-label="Tra cứu ngày lịch">
+            <form id="form-lich" novalidate>
+                <div class="nhom-nhap">
+                    <label for="ngay">Ngày</label>
+                    <input type="number" id="ngay" name="ngay" min="1" max="31" inputmode="numeric" value="24" required>
+                </div>
+
+                <div class="nhom-nhap">
+                    <label for="thang">Tháng</label>
+                    <input type="number" id="thang" name="thang" min="1" max="12" inputmode="numeric" value="12" required>
+                </div>
+
+                <div class="nhom-nhap">
+                    <label for="nam">Năm</label>
+                    <input type="number" id="nam" name="nam" min="1" max="9999" inputmode="numeric" value="2026" required>
+                </div>
+
+                <button type="submit" class="nut-in-lich">In lịch</button>
+            </form>
+            <p class="thong-bao-loi" id="thong-bao-loi" role="alert" aria-live="assertive"></p>
+        </section>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
