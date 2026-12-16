@@ -35,3 +35,51 @@ const DANH_SACH_KY_QUAN = [
         anh: "images/6-phong-nha.jpg",
     },
 ];
+
+/**
+ * Tạo phần tử thẻ <article class="the"> cho một kỳ quan.
+ * @param {{ ten: string, moTa: string, anh: string }} kyQuan
+ * @param {number} thuTu
+ * @returns {HTMLElement}
+ */
+function taoTheKyQuan(kyQuan, thuTu) {
+    const the = document.createElement("article");
+    the.className = "the";
+
+    const hinh = document.createElement("img");
+    hinh.src = kyQuan.anh;
+    hinh.alt = `${thuTu}. ${kyQuan.ten}`;
+    hinh.loading = "lazy";
+
+    const noiDung = document.createElement("div");
+    noiDung.className = "noi-dung-the";
+
+    const tieuDe = document.createElement("h2");
+    tieuDe.textContent = `${thuTu}. ${kyQuan.ten}`;
+
+    const moTa = document.createElement("p");
+    moTa.textContent = kyQuan.moTa;
+
+    noiDung.append(tieuDe, moTa);
+    the.append(hinh, noiDung);
+    return the;
+}
+
+/**
+ * Kết xuất toàn bộ 6 thẻ kỳ quan vào lưới hiển thị.
+ */
+function hienThiDanhSachKyQuan() {
+    const luoiEl = document.getElementById("danh-sach-ky-quan");
+    if (!luoiEl) {
+        return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    DANH_SACH_KY_QUAN.forEach((kyQuan, index) => {
+        fragment.appendChild(taoTheKyQuan(kyQuan, index + 1));
+    });
+
+    luoiEl.replaceChildren(fragment);
+}
+
+document.addEventListener("DOMContentLoaded", hienThiDanhSachKyQuan);
