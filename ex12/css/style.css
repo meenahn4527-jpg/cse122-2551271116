@@ -57,3 +57,39 @@ body {
     box-shadow: var(--shadow-card);
     padding: 24px 20px;
 }
+
+/* Tờ lịch bloc truyền thống */
+.to-lich {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-box);
+    padding: 20px 16px;
+    text-align: center;
+}
+
+.to-lich .nam {
+    color: var(--color-red);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.to-lich .thang {
+    color: var(--color-blue);
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.to-lich .ngay {
+    color: var(--color-red);
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 10px 0 6px;
+}
+
+.to-lich .thu {
+    color: var(--color-blue);
+    font-size: 18px;
+    font-weight: 600;
+}
