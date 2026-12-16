@@ -93,3 +93,84 @@ body {
     font-size: 18px;
     font-weight: 600;
 }
+
+/* Dòng lời chào theo thời gian thực */
+.chao {
+    color: var(--color-red);
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    margin: 16px 0;
+}
+
+/* Biểu mẫu tra cứu ngày/tháng/năm */
+#form-lich {
+    border: 2px solid var(--color-blue);
+    border-radius: var(--radius-box);
+    padding: 14px 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.nhom-nhap label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-label);
+}
+
+.nhom-nhap input {
+    width: 72px;
+    padding: 8px 6px;
+    border: 1px solid var(--color-input-border);
+    border-radius: var(--radius-control);
+    font-family: inherit;
+    font-size: 14px;
+    text-align: center;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-nhap input[aria-invalid="true"] {
+    border-color: var(--color-error);
+}
+
+.nut-in-lich {
+    min-height: 44px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: var(--radius-control);
+    background-color: var(--color-btn-bg);
+    color: var(--color-surface);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.nut-in-lich:hover {
+    background-color: var(--color-btn-hover);
+}
+
+.nut-in-lich:active {
+    transform: translateY(1px);
+}
+
+.thong-bao-loi {
+    min-height: 20px;
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--color-error);
+    text-align: center;
+}
