@@ -52,3 +52,44 @@ body {
     flex-direction: column;
     gap: 18px;
 }
+
+/* Khung đồng hồ nền đen */
+.khung-dong-ho {
+    background-color: var(--color-clock-bg);
+    border-radius: var(--radius-clock);
+    padding: 24px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.so-led {
+    display: block;
+    width: 44px;
+    height: auto;
+    aspect-ratio: 44 / 72;
+}
+
+.dau-hai-cham {
+    display: block;
+    width: 20px;
+    height: auto;
+    aspect-ratio: 20 / 72;
+}
+
+/* Khung lời chào theo buổi */
+.khung-chao {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-greeting);
+    box-shadow: var(--shadow-greeting);
+    padding: 18px 16px;
+    text-align: center;
+}
+
+.chao {
+    color: var(--color-greeting);
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.25;
+}
