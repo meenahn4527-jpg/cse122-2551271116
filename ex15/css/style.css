@@ -148,3 +148,39 @@ body {
 .nut-bang:hover {
     background-color: var(--color-btn-eq-hover);
 }
+
+/* Trạng thái focus truy cập bằng bàn phím */
+.nut:focus-visible {
+    outline: 2px solid var(--color-screen-text);
+    outline-offset: 2px;
+}
+
+/* Giao diện thích ứng cho màn hình rất nhỏ */
+@media (max-width: 380px) {
+    body {
+        padding: 12px;
+    }
+
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
+
+    .ban-phim {
+        gap: 8px;
+    }
+
+    .nut {
+        min-height: 46px;
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nut {
+        transition: none;
+    }
+}
