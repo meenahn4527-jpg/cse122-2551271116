@@ -49,3 +49,39 @@ function layLoiChaoTheoGio(gio) {
     }
     return "Chào buổi tối";
 }
+
+/**
+ * Cập nhật đồng hồ thời gian thực và lời chào theo giờ hiện tại.
+ */
+function capNhat() {
+    const bayGio = new Date();
+    const gio = bayGio.getHours();
+    const phut = bayGio.getMinutes();
+    const giay = bayGio.getSeconds();
+
+    capNhatCapSo(
+        document.getElementById("gio-chuc"),
+        document.getElementById("gio-don-vi"),
+        gio
+    );
+    capNhatCapSo(
+        document.getElementById("phut-chuc"),
+        document.getElementById("phut-don-vi"),
+        phut
+    );
+    capNhatCapSo(
+        document.getElementById("giay-chuc"),
+        document.getElementById("giay-don-vi"),
+        giay
+    );
+
+    const loiChaoEl = document.getElementById("loi-chao");
+    if (loiChaoEl) {
+        loiChaoEl.textContent = layLoiChaoTheoGio(gio);
+    }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    capNhat();
+    setInterval(capNhat, 1000);
+});
