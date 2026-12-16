@@ -1,0 +1,59 @@
+:root {
+    --color-red: #C62828;
+    --color-blue: #1565C0;
+    --color-border-light: #ccc;
+    --color-surface: #FFFFFF;
+    --color-card-bg: rgba(255, 255, 255, 0.94);
+    --color-page-bg: #f4f6f9;
+    --color-text: #1e293b;
+    --color-label: #334155;
+    --color-input-border: #cbd5e1;
+    --color-btn-bg: #475569;
+    --color-btn-hover: #334155;
+    --color-error: #b91c1c;
+    --shadow-card: 0 10px 28px rgba(15, 23, 42, 0.1);
+    --radius-card: 10px;
+    --radius-box: 8px;
+    --radius-control: 6px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.tieu-de-an {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-text);
+    background-color: var(--color-page-bg);
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+}
+
+/* Khung chính bao toàn bộ ứng dụng */
+.khung-bai {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: 24px 20px;
+}
