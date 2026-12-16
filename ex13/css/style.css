@@ -93,3 +93,51 @@ body {
     font-weight: 500;
     line-height: 1.25;
 }
+
+/* Giao diện thích ứng cho thiết bị màn hình nhỏ */
+@media (max-width: 600px) {
+    .khung-bai {
+        padding: 16px;
+        gap: 14px;
+    }
+
+    .khung-dong-ho {
+        padding: 18px 12px;
+        gap: 4px;
+    }
+
+    .so-led {
+        width: 34px;
+    }
+
+    .dau-hai-cham {
+        width: 14px;
+    }
+
+    .chao {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 400px) {
+    .khung-dong-ho {
+        padding: 14px 8px;
+        gap: 3px;
+    }
+
+    .so-led {
+        width: 26px;
+    }
+
+    .dau-hai-cham {
+        width: 11px;
+    }
+
+    .khung-chao {
+        padding: 14px 10px;
+    }
+
+    .chao {
+        font-size: 22px;
+    }
+}
