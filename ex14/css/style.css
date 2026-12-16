@@ -58,3 +58,52 @@ header h1 {
     padding: 14px 24px;
     border-bottom: 1px solid var(--color-border);
 }
+
+/* Lưới 6 kỳ quan: 3 cột × 2 hàng */
+.luoi-ky-quan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
+
+/* Mỗi thẻ kỳ quan */
+article.the {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+article.the:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+}
+
+article.the img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.noi-dung-the {
+    padding: 12px 14px 14px;
+}
+
+.noi-dung-the h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 6px;
+}
+
+.noi-dung-the p {
+    font-size: 13.5px;
+    color: var(--color-muted);
+    line-height: 1.45;
+}
