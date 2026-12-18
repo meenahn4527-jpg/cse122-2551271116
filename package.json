@@ -1,0 +1,12 @@
+{
+  "name": "cse122-2551271116",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn CSE122 - Phát triển ứng dụng Web cơ bản (HTML5, CSS3, JavaScript).",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=5500"
+  },
+  "author": "Nguyen Minh Anh (2551271116)",
+  "license": "ISC"
+}
