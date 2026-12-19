@@ -1,0 +1,225 @@
+:root {
+    --bg-page: #fff7ed;
+    --bg-card: #ffffff;
+    --text-main: #431407;
+    --text-muted: #7c2d12;
+    --border-card: #fed7aa;
+    --border-input: #fdba74;
+    --accent: #c2410c;
+    --accent-hover: #9a3412;
+    --error: #dc2626;
+    --error-bg: #fef2f2;
+    --success: #16a34a;
+    --success-bg: #f0fdf4;
+    --shadow: 0 12px 28px rgba(194, 65, 12, 0.1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+.page-header {
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+}
+
+.eyebrow {
+    margin: 0 0 0.25rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.subtitle {
+    margin: 0.5rem auto 0;
+    max-width: 520px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 1rem 1rem 2.5rem;
+}
+
+.the-dk {
+    width: 100%;
+    max-width: 560px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.the-dk h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.35rem;
+    text-align: center;
+    color: var(--accent);
+}
+
+.field {
+    margin-bottom: 1.1rem;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.field label span {
+    color: var(--error);
+}
+
+.field input {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    font: inherit;
+    color: var(--text-main);
+    background-color: var(--bg-card);
+    border: 1.5px solid var(--border-input);
+    border-radius: 8px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.2);
+}
+
+.field input.loi {
+    border: 2px solid var(--error);
+    background-color: var(--error-bg);
+}
+
+.field input.ok {
+    border: 2px solid var(--success);
+    background-color: var(--bg-card);
+}
+
+.tb {
+    min-height: 1.35rem;
+    margin-top: 0.35rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.tb.loi {
+    color: var(--error);
+}
+
+.tb.ok {
+    color: var(--success);
+}
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.85rem 1.25rem;
+    font: inherit;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: var(--accent);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--accent-hover);
+}
+
+button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+button[type="submit"]:focus-visible {
+    outline: 3px solid rgba(194, 65, 12, 0.35);
+    outline-offset: 2px;
+}
+
+.form-status {
+    margin: 1rem 0 0;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.ok {
+    color: var(--success);
+    background-color: var(--success-bg);
+    border: 1px solid #bbf7d0;
+}
+
+.form-status.loi {
+    color: var(--error);
+    background-color: var(--error-bg);
+    border: 1px solid #fecaca;
+}
+
+.page-footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+    .the-dk {
+        padding: 1.35rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #1c1917;
+        --bg-card: #292524;
+        --text-main: #fafaf9;
+        --text-muted: #fdba74;
+        --border-card: #78350f;
+        --border-input: #57534e;
+        --accent: #ea580c;
+        --accent-hover: #c2410c;
+        --error-bg: #450a0a;
+        --success-bg: #052e16;
+        --shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .field input.ok {
+        background-color: var(--bg-card);
+    }
+}
