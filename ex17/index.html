@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài tập 17 - Kiểm tra dữ liệu biểu mẫu đăng ký tài khoản bằng JavaScript theo thời gian thực.">
+    <title>Bài 17 - Đăng ký tài khoản (Form Validation)</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">CSE122 · Bài 17</p>
+        <h1>Kiểm tra dữ liệu biểu mẫu</h1>
+        <p class="subtitle">Xác thực trực tiếp khi nhập liệu và khi gửi biểu mẫu bằng JavaScript thuần.</p>
+    </header>
+
+    <main class="container">
+        <form class="the-dk" id="registerForm" novalidate aria-describedby="formStatus">
+            <h2>Đăng ký tài khoản</h2>
+
+            <div class="field">
+                <label for="fullName">Họ và tên <span aria-hidden="true">*</span></label>
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Nguyễn Văn An"
+                    autocomplete="name"
+                    required
+                    aria-describedby="fullNameFeedback"
+                >
+                <div class="tb" id="fullNameFeedback" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+                <label for="email">Email <span aria-hidden="true">*</span></label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="an.nv@tlu.edu.vn"
+                    autocomplete="email"
+                    required
+                    aria-describedby="emailFeedback"
+                >
+                <div class="tb" id="emailFeedback" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+                <label for="password">Mật khẩu <span aria-hidden="true">*</span></label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Tối thiểu 6 ký tự"
+                    autocomplete="new-password"
+                    required
+                    aria-describedby="passwordFeedback"
+                >
+                <div class="tb" id="passwordFeedback" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+                <label for="confirmPassword">Xác nhận mật khẩu <span aria-hidden="true">*</span></label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Nhập lại mật khẩu"
+                    autocomplete="new-password"
+                    required
+                    aria-describedby="confirmPasswordFeedback"
+                >
+                <div class="tb" id="confirmPasswordFeedback" aria-live="polite"></div>
+            </div>
+
+            <button type="submit">Đăng ký</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+
+    <footer class="page-footer">
+        <p>Thực hành CSE122 — Nguyen Minh Anh (2551271116)</p>
+    </footer>
+</body>
+</html>
