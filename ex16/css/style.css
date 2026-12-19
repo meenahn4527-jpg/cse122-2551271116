@@ -1,0 +1,245 @@
+:root {
+    --bg-page: #f5f3ff;
+    --bg-card: #ffffff;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --text-done: #9ca3af;
+    --accent: #6d28d9;
+    --accent-hover: #5b21b6;
+    --border-soft: #ede9fe;
+    --border-input: #ddd6fe;
+    --check-border: #c4b5fd;
+    --danger-bg: #fde2e2;
+    --danger-bg-hover: #fecaca;
+    --danger-text: #9b1c1c;
+    --shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg-page);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.khung-trang {
+    width: 100%;
+    max-width: 600px;
+}
+
+.ung-dung {
+    width: 600px;
+    max-width: 100%;
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+header {
+    background: var(--accent);
+    color: #ffffff;
+    padding: 18px 24px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+header .mo-ta {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.thanh-nhap {
+    display: flex;
+    padding: 16px 24px;
+    gap: 12px;
+    border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #ddd6fe;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.thanh-nhap input:focus {
+    border-color: #6d28d9;
+}
+
+.thanh-nhap button {
+    padding: 10px 20px;
+    background: #6d28d9;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.thanh-nhap button:hover {
+    background: #5b21b6;
+}
+
+.danh-sach {
+    list-style: none;
+    padding: 0 24px;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px dashed #ede9fe;
+    gap: 12px;
+}
+
+.danh-sach li:last-child {
+    border-bottom: none;
+}
+
+.o-kiem {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    border: 2px solid #c4b5fd;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.o-kiem::after {
+    content: '';
+    width: 12px;
+    height: 12px;
+    background: #6d28d9;
+    border-radius: 3px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+li.done .o-kiem {
+    background: #6d28d9;
+    border-color: #6d28d9;
+}
+
+li.done .o-kiem::after {
+    opacity: 1;
+}
+
+.ten-cong-viec {
+    flex: 1;
+    font-size: 0.95rem;
+    color: #1f2937;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+li.done .ten-cong-viec {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.nut-xoa {
+    padding: 6px 14px;
+    background: #fde2e2;
+    color: #9b1c1c;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.nut-xoa:hover {
+    background: #fecaca;
+}
+
+.chan-trang {
+    padding: 14px 24px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-soft);
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .thanh-nhap {
+        flex-direction: column;
+        padding: 14px 16px;
+    }
+
+    .thanh-nhap button {
+        width: 100%;
+    }
+
+    .danh-sach {
+        padding: 0 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f0d1a;
+        --bg-card: #1e1b2e;
+        --text-main: #f3f4f6;
+        --text-muted: #a1a1aa;
+        --text-done: #6b7280;
+        --border-soft: #2e2948;
+        --border-input: #3f3863;
+        --check-border: #7c3aed;
+        --danger-bg: #450a0a;
+        --danger-bg-hover: #7f1d1d;
+        --danger-text: #fca5a5;
+        --shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+    }
+
+    .thanh-nhap input {
+        background: var(--bg-page);
+        color: var(--text-main);
+        border-color: var(--border-input);
+    }
+
+    .ten-cong-viec {
+        color: var(--text-main);
+    }
+
+    .danh-sach li {
+        border-bottom-color: var(--border-soft);
+    }
+
+    .nut-xoa {
+        background: var(--danger-bg);
+        color: var(--danger-text);
+    }
+
+    .nut-xoa:hover {
+        background: var(--danger-bg-hover);
+    }
+}
