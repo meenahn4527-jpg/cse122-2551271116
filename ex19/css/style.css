@@ -1,0 +1,136 @@
+:root {
+    --bg-page: #fdf8ee;
+    --bg-card: #ffffff;
+    --text-main: #2b2620;
+    --text-muted: #6c6257;
+    --gold: #c9a227;
+    --orange-dashed: #e07b00;
+    --highlight-red: #c62828;
+    --shadow-card: 0 12px 30px rgba(43, 38, 32, 0.1);
+    --shadow-photo: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+.container {
+    flex: 1;
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+    display: flex;
+    align-items: center;
+}
+
+.destination-card {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    align-items: center;
+    background-color: var(--bg-card);
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: var(--shadow-card);
+}
+
+.photo-col {
+    margin: 0;
+}
+
+.photo-col img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: var(--shadow-photo);
+}
+
+.photo-col figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-align: center;
+    font-style: italic;
+}
+
+.content-col h1 {
+    margin: 0 0 1.25rem;
+    color: var(--gold);
+    font-size: 28px;
+    line-height: 1.3;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25), 2px 3px 6px rgba(201, 162, 39, 0.35);
+}
+
+.info-box {
+    border: 2px dashed var(--orange-dashed);
+    border-radius: 8px;
+    padding: 1.35rem 1.5rem;
+    background-color: rgba(224, 123, 0, 0.04);
+}
+
+.info-box p {
+    margin: 0 0 1rem;
+    text-align: justify;
+    font-size: 1.02rem;
+}
+
+.info-box p:last-child {
+    margin-bottom: 0;
+}
+
+.highlight {
+    color: var(--highlight-red);
+    font-weight: 700;
+}
+
+.page-footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 760px) {
+    .destination-card {
+        grid-template-columns: 1fr;
+        padding: 1.35rem;
+    }
+
+    .photo-col img {
+        max-height: 380px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #141210;
+        --bg-card: #211d19;
+        --text-main: #f5efe7;
+        --text-muted: #c2b6a6;
+        --gold: #eab308;
+        --highlight-red: #f87171;
+        --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .info-box {
+        background-color: rgba(224, 123, 0, 0.08);
+    }
+}
