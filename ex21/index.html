@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài tập 21 - Bố cục cổng thông tin 4 vùng bằng CSS Grid Areas thay thế frameset truyền thống.">
+    <title>Bài 21 - Hệ thống bài tập Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="portal">
+        <header class="banner">
+            <img
+                class="logo"
+                src="images/center-logo.svg"
+                alt="Logo Trung Tâm Tin học"
+                width="76"
+                height="76"
+            >
+            <div class="banner-text">
+                <h1>Hệ thống bài tập Lập trình Web</h1>
+                <p>Bố cục cổng thông tin 4 vùng với CSS Grid Areas</p>
+            </div>
+        </header>
+
+        <nav class="menu" aria-label="Danh mục bài tập">
+            <h2>Danh mục</h2>
+            <ul>
+                <li><a class="active" href="#html-section">Ngôn ngữ HTML</a></li>
+                <li><a href="#js-section">Ngôn ngữ JavaScript</a></li>
+                <li><a href="#js-obj-section">Các đối tượng trong JavaScript</a></li>
+                <li><a href="#css-section">CSS và bố cục hiện đại</a></li>
+            </ul>
+        </nav>
+
+        <main class="main" id="html-section">
+            <h2>Bài tập HTML cơ bản</h2>
+
+            <nav class="sub-nav" aria-label="Bài tập chuỗi">
+                <a href="#reverse-string">Đảo chuỗi</a>
+                <span aria-hidden="true">•</span>
+                <a href="#parse-string">Phân tích chuỗi</a>
+                <span aria-hidden="true">•</span>
+                <a href="#replace-string">Tìm và thay thế</a>
+            </nav>
+
+            <section class="content-card">
+                <p class="prompt">Thiết kế trang web có nội dung như sau:</p>
+                <div class="demo-box">
+                    <h3>Trung Tâm Tin học – ĐH KHTN</h3>
+                    <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+                </div>
+            </section>
+
+            <section class="info-strip" id="css-section" aria-label="Ghi chú bố cục">
+                <p>Bố cục 4 vùng (<code>banner</code>, <code>menu</code>, <code>main</code>, <code>qc</code>) được xây dựng hoàn toàn bằng <strong>CSS Grid Areas</strong>, tự động chuyển về 1 cột trên màn hình nhỏ thay cho thẻ <code>&lt;frameset&gt;</code> cũ.</p>
+            </section>
+        </main>
+
+        <aside class="qc" aria-label="Khóa học gợi ý">
+            <h2>Thông tin khóa học</h2>
+            <a class="ad-link" href="#html-section">
+                <img src="images/ad-01.svg" alt="Khóa học HTML5 và CSS3 - Thực hành CSS Grid" width="240" height="200">
+            </a>
+            <a class="ad-link" href="#js-section">
+                <img src="images/ad-02.svg" alt="Khóa học JavaScript ES6 - Xử lý DOM và Sự kiện" width="240" height="200">
+            </a>
+        </aside>
+    </div>
+
+    <footer class="page-footer">
+        <p>Thực hành CSE122 — Nguyen Minh Anh (2551271116)</p>
+    </footer>
+</body>
+</html>
