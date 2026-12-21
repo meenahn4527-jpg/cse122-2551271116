@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài tập 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter.">
+    <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">CSE122 · Bài 20</p>
+        <h1>Phòng thí nghiệm hiệu ứng ảnh</h1>
+        <p class="subtitle">Khám phá các hiệu ứng CSS3 Filter, Transform và SVG Filter ngay trên trình duyệt.</p>
+    </header>
+
+    <main class="container">
+        <section class="khung-anh" aria-label="Khung hiển thị hiệu ứng ảnh">
+            <img
+                id="targetImage"
+                class="effect-target fx-gray"
+                src="images/rose.gif"
+                alt="Bông hoa hồng minh họa hiệu ứng CSS3 và SVG Filter"
+                width="260"
+                height="260"
+            >
+            <p class="art-text" id="artText">Special For You</p>
+            <p class="active-label" id="activeLabel" aria-live="polite">Hiệu ứng đang bật: Gray</p>
+        </section>
+
+        <section class="thanh-nut" aria-label="Danh sách hiệu ứng">
+            <button type="button" class="effect-btn active" data-effect="gray">Gray</button>
+            <button type="button" class="effect-btn" data-effect="xray">Xray</button>
+            <button type="button" class="effect-btn" data-effect="invert">Invert</button>
+            <button type="button" class="effect-btn" data-effect="fliph">FlipH</button>
+            <button type="button" class="effect-btn" data-effect="flipv">FlipV</button>
+            <button type="button" class="effect-btn" data-effect="glow">Glow</button>
+            <button type="button" class="effect-btn" data-effect="shadow">Shadow</button>
+            <button type="button" class="effect-btn" data-effect="bold-shadow">Bold Shadow</button>
+            <button type="button" class="effect-btn" data-effect="dropshadow">DropShadow</button>
+            <button type="button" class="effect-btn" data-effect="blur">Blur</button>
+            <button type="button" class="effect-btn" data-effect="wave">Wave</button>
+            <button type="button" class="effect-btn" data-effect="mask">Mask</button>
+            <button type="button" class="effect-btn" data-effect="alpha">Alpha</button>
+        </section>
+    </main>
+
+    <svg class="svg-defs" aria-hidden="true" width="0" height="0" focusable="false">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.025 0.06" numOctaves="2" result="turbulence" />
+                <feDisplacementMap in2="turbulence" in="SourceGraphic" scale="16" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <footer class="page-footer">
+        <p>Thực hành CSE122 — Nguyen Minh Anh (2551271116)</p>
+    </footer>
+</body>
+</html>
