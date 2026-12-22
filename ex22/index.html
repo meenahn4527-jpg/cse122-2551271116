@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài tập 22 - Chuyển đổi giao diện Sáng / Tối bằng CSS Variables và JavaScript.">
+    <title>Bài 22 - Chế độ Tối / Sáng</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="thanh-dau">
+        <h1>Chế độ Tối / Sáng</h1>
+        <button
+            type="button"
+            class="cong-gat"
+            id="themeToggle"
+            role="switch"
+            aria-checked="false"
+            aria-label="Chuyển đổi chế độ tối và sáng"
+        >
+            <span class="nut-gat" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <main class="noi-dung">
+        <p class="mo-ta">
+            Bấm công tắc góc phải để chuyển đổi linh hoạt giữa hai chủ đề màu sắc thông qua biến CSS và JavaScript.
+        </p>
+
+        <section class="luoi-the" aria-label="Các kỹ thuật áp dụng">
+            <article class="the">
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Khai báo toàn bộ bảng màu ở <code>:root</code> cho giao diện sáng và ghi đè trong <code>body.toi</code> cho giao diện tối.</p>
+            </article>
+
+            <article class="the">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Lắng nghe sự kiện click trên nút công tắc, bật/tắt lớp <code>.toi</code> trên thẻ <code>&lt;body&gt;</code> và cập nhật <code>aria-checked</code>.</p>
+            </article>
+
+            <article class="the">
+                <h2>Chuyển màu mượt</h2>
+                <p>Sử dụng thuộc tính <code>transition</code> giúp màu nền, màu chữ và viền chuyển đổi êm ái, dễ chịu cho mắt.</p>
+            </article>
+        </section>
+
+        <p class="trang-thai" id="themeStatus" aria-live="polite">
+            Đây là giao diện ở chế độ SÁNG (đang bật).
+        </p>
+    </main>
+
+    <footer class="chan-trang">
+        <p>Thực hành CSE122 — Nguyen Minh Anh (2551271116)</p>
+    </footer>
+</body>
+</html>
