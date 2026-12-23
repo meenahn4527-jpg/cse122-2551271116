@@ -1,0 +1,222 @@
+:root {
+    --bg-page: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --border-card: #e2e8f0;
+    --accent: #4f46e5;
+    --accent-hover: #4338ca;
+    --badge-bg: #eef2ff;
+    --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
+    --shadow-hot: 0 18px 36px rgba(79, 70, 229, 0.22);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+.page-header {
+    text-align: center;
+    padding: 3rem 1rem 2rem;
+}
+
+.eyebrow {
+    margin: 0 0 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+}
+
+.subtitle {
+    margin: 0.6rem auto 0;
+    max-width: 560px;
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.container {
+    flex: 1;
+    max-width: 1040px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1rem 1.25rem 3.5rem;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 16px;
+    padding: 2rem 1.75rem;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+    transform: translateY(-6px);
+}
+
+.plan.hot {
+    border: 2px solid var(--accent);
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hot);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+.badge {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    background-color: var(--badge-bg);
+    color: var(--accent);
+}
+
+.hot-badge {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+.plan h2 {
+    margin: 1rem 0 0.25rem;
+    font-size: 1.45rem;
+}
+
+.price {
+    margin: 0.5rem 0 1.25rem;
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.price span {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-muted);
+}
+
+.features {
+    flex: 1;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.75rem;
+}
+
+.features li {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--border-card);
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.features li::before {
+    content: "✓";
+    color: var(--accent);
+    font-weight: 800;
+}
+
+.btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.85rem 1.25rem;
+    border-radius: 10px;
+    font-weight: 700;
+    color: var(--accent);
+    background-color: var(--badge-bg);
+    border: 1px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn:hover {
+    border-color: var(--accent);
+}
+
+.btn-hot {
+    background-color: var(--accent);
+    color: #ffffff;
+}
+
+.btn-hot:hover {
+    background-color: var(--accent-hover);
+}
+
+.btn:focus-visible {
+    outline: 3px solid rgba(79, 70, 229, 0.35);
+    outline-offset: 2px;
+}
+
+.page-footer {
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-main: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border-card: #334155;
+        --badge-bg: #312e81;
+        --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.35);
+        --shadow-hot: 0 18px 36px rgba(79, 70, 229, 0.35);
+    }
+
+    .badge {
+        color: #c7d2fe;
+    }
+
+    .btn {
+        color: #e0e7ff;
+    }
+}
