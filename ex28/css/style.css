@@ -1,0 +1,19 @@
+:root {
+    --carousel-max-width: 900px;
+    --carousel-height: 360px;
+}
+
+.container {
+    max-width: var(--carousel-max-width);
+}
+
+.carousel-item img {
+    height: var(--carousel-height);
+    object-fit: cover;
+}
+
+@media (max-width: 575px) {
+    .carousel-item img {
+        height: 240px;
+    }
+}
