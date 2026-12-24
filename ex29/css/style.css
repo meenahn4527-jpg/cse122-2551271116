@@ -1,0 +1,12 @@
+:root {
+    --table-container-max: 960px;
+}
+
+.container {
+    max-width: var(--table-container-max);
+}
+
+.table td,
+.table th {
+    white-space: nowrap;
+}
