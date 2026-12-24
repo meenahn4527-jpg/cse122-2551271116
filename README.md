@@ -39,6 +39,12 @@ cse122-2551271116/
 ├── ex22/             # Chuyển đổi giao diện Sáng / Tối (CSS Variables & JS)
 ├── ex23/             # Thư viện ảnh nghệ thuật (Hover Zoom)
 ├── ex24/             # Bảng giá dịch vụ 3 gói (Pricing Table, CSS thuần)
+├── ex25/             # Trang du lịch Navbar & Grid (Bootstrap 6)
+├── ex26/             # Form đăng ký CLB Lập trình Web (Bootstrap 6 + JS)
+├── ex27/             # Card, Dialog & Accordion danh lam thắng cảnh (Bootstrap 6)
+├── ex28/             # Carousel & Tabs/Pills điểm đến (Bootstrap 6)
+├── ex29/             # Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)
+├── ex30/             # Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -57,6 +63,12 @@ cse122-2551271116/
 | `ex22/` | Chuyển đổi giao diện Sáng / Tối | CSS Custom Properties (`:root`, `body.toi`), JS, `localStorage` |
 | `ex23/` | Thư viện ảnh nghệ thuật Hover Zoom | HTML5 `<figure>`, CSS Grid 3 cột, `transform: scale(1.12)`, overlay |
 | `ex24/` | Bảng giá khoá học 3 gói (Pricing Table) | HTML5, CSS Grid + Flexbox (`flex: 1`), gói Pro nổi bật (`Bootstrap 6`) |
+| `ex25/` | Trang du lịch CSE.TLU Travel | Bootstrap 6 (`navbar`, `drawer`, `md:col-4`), CSS3 |
+| `ex26/` | Form đăng ký CLB Lập trình Web | Bootstrap 6 (`data-bs-validate`, `form-control`, `radio`, `check`), JS |
+| `ex27/` | Danh lam thắng cảnh (Card, Dialog & Accordion) | Bootstrap 6 (`dialog`, native `<details>` accordion), JS module |
+| `ex28/` | Khám phá điểm đến (Carousel & Tabs) | Bootstrap 6 (`carousel-overlay`, `nav-pills`, `tab-pane`) |
+| `ex29/` | Bảng kết quả học tập & Phân trang | Bootstrap 6 (`table-responsive`, `badge`, `pagination`), JS module |
+| `ex30/` | Bảng điều khiển quản trị Admin Dashboard | Bootstrap 6 (`bg-inverse`, `md:col-3`, `progress`, `list-group`) |
 
 ## Điểm cải thiện chất lượng
 
