@@ -1,0 +1,26 @@
+:root {
+    --card-img-height: 175px;
+}
+
+.card-img-top {
+    width: 100%;
+    height: var(--card-img-height);
+    object-fit: cover;
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.accordion-icon {
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+details[open] .accordion-icon {
+    transform: rotate(180deg);
+}
