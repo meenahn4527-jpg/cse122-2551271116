@@ -1,0 +1,23 @@
+:root {
+    --card-img-height: 180px;
+}
+
+.card-img-top {
+    width: 100%;
+    height: var(--card-img-height);
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+@media (max-width: 767px) {
+    .hero-box {
+        text-align: center;
+    }
+}
