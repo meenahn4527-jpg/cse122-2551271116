@@ -1,0 +1,13 @@
+:root {
+    --club-card-max: 720px;
+}
+
+.club-card {
+    max-width: var(--club-card-max);
+}
+
+@media (max-width: 575px) {
+    .club-card .card-body {
+        padding: 1rem;
+    }
+}
